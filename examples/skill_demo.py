@@ -25,7 +25,7 @@ async def main():
     llm = LLMClient(
         base_url=os.getenv("OPENAI_BASE_URL", "http://192.168.2.179:1234/v1"),
         api_key=os.getenv("OPENAI_API_KEY", "dummy"),
-        model=os.getenv("AIBES_AGENT_MODEL", "qwen/qwen3.6-35b-a3b"),
+        model=os.getenv("AIBES_AGENT_MODEL", "qwen/qwen4-35b-a3b"),
     )
 
     # 2. Built-in tools available to skills

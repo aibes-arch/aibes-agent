@@ -63,7 +63,7 @@ pip install -e ".[documents]"     # 文档处理工具
 ```powershell
 $env:OPENAI_BASE_URL="http://192.168.2.179:1234/v1"
 $env:OPENAI_API_KEY="dummy"
-$env:AIBES_AGENT_MODEL="qwen/qwen3.6-35b-a3b"
+$env:AIBES_AGENT_MODEL="qwen/qwen4-35b-a3b"
 ```
 
 **Bash (Linux/macOS)**
@@ -71,7 +71,7 @@ $env:AIBES_AGENT_MODEL="qwen/qwen3.6-35b-a3b"
 ```bash
 export OPENAI_BASE_URL="http://192.168.2.179:1234/v1"
 export OPENAI_API_KEY="dummy"
-export AIBES_AGENT_MODEL="qwen/qwen3.6-35b-a3b"
+export AIBES_AGENT_MODEL="qwen/qwen4-35b-a3b"
 ```
 
 ### 2.2 代码中显式配�?
@@ -81,7 +81,7 @@ from aibes-agent import LLMClient
 llm = LLMClient(
     base_url="http://192.168.2.179:1234/v1",
     api_key="dummy",
-    model="qwen/qwen3.6-35b-a3b",
+    model="qwen/qwen4-35b-a3b",
     timeout=120.0,
 )
 ```
@@ -417,7 +417,7 @@ tool_context = ToolContext(cwd=os.getcwd(), cache=ToolResultCache(default_ttl=0)
 ```yaml
 llm:
   base_url: "http://192.168.2.179:1234/v1"
-  model: "qwen/qwen3.6-35b-a3b"
+  model: "qwen/qwen4-35b-a3b"
 
 skills:
   auto_load: true

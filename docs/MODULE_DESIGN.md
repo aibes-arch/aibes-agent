@@ -431,7 +431,7 @@ async for event in agent.run(task):
 llm = LLMClient(
     base_url="http://192.168.2.179:1234/v1",
     api_key="dummy",
-    model="qwen/qwen3.6-35b-a3b",
+    model="qwen/qwen4-35b-a3b",
     timeout=120.0,
 )
 ```

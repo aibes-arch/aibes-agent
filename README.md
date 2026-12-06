@@ -237,7 +237,7 @@ pip install -e ".[dev,web,mcp]"
 # 2. 配置环境变量，或创建 aibes-agent.yaml
 export OPENAI_BASE_URL=http://192.168.2.179:1234/v1
 export OPENAI_API_KEY=sk-xxx
-export AIBES_AGENT_MODEL=qwen/qwen3.6-35b-a3b
+export AIBES_AGENT_MODEL=qwen/qwen4-35b-a3b
 
 # 3. 运行示例
 aibes-agent run examples/readme_demo.py

@@ -3,18 +3,18 @@
 llm:
   base_url: "http://192.168.2.179:1234/v1"
   api_key: "dummy"
-  model: "qwen/qwen3.6-35b-a3b"
+  model: "qwen/qwen4-35b-a3b"
   timeout: 120.0
   max_retries: 2
   retry_delay: 1.0
 
 router:
-  default: "qwen/qwen3.6-35b-a3b"
+  default: "qwen/qwen4-35b-a3b"
   rules:
     - pattern: "^(write|edit|create).*"
       model: "qwen/qwen3-coder-plus-32k"
     - pattern: "^(search|read|analyze).*"
-      model: "qwen/qwen3.6-35b-a3b"
+      model: "qwen/qwen4-35b-a3b"
 
 permissions:
   mode: auto
